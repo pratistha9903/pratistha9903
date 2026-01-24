@@ -21,7 +21,7 @@ My projects emphasize **offline-first design**, **real-world workflows**, and **
 
 ## 🚀 Featured Projects
 
-### 🏭 Industrial Downtime Tracker App (Flagship Project)
+### 🏭 Industrial Downtime Tracker App
 **Tech Stack:** React Native, Expo, Node.js, Express.js, Supabase, AsyncStorage  
 
 A cross-platform **factory floor application** designed to capture and analyze machine downtime — even without internet connectivity.
