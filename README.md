@@ -16,8 +16,7 @@ who adapts fast in startup environments.
 - Deployed backend on Render
 
 🔗 Backend Repo:  
-https://github.com/pratistha9903/smart-task-manager-backend
-
+https://github.com/pratistha9903/smart-task-manager-fullstack
 ---
 
 ### 🔹 Industrial Downtime Tracker App
