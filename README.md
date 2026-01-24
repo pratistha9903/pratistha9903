@@ -107,11 +107,6 @@ https://github.com/pratistha9903/Habit-Tracker
 
 ---
 
-## 📊 GitHub Stats
-
-![Pratistha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pratistha9903&show_icons=true)
-
----
 
 ## 🤝 Let’s Connect
 
