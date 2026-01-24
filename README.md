@@ -38,7 +38,10 @@ A cross-platform **factory floor application** designed to capture and analyze m
 https://github.com/pratistha9903/Industrial-Downtime-Alerts-Management-App  
 
 📱 **Live Preview (Expo):**  
-https://expo.dev/preview/update?message=Industrial+Downtime+Tracker&updateRuntimeVersion=1.0.0&createdAt=2026-01-05T06%3A56%3A42.741Z&slug=exp&projectId=ce79cd3d-031f-4651-9dca-e3559e6dfd3c  
+
+https://expo.dev/preview/update?message=Industrial+Downtime+Tracker&updateRuntimeVersion=1.0.0&createdAt=2026-01-05T06%3A56%3A42.741Z&slug=exp&projectId=ce79cd3d-031f-4651-9dca-e3559e6dfd3c&group=793ebdc3-6511-4fd4-a342-58a1abe31616
+
+Scan QR  on Expo App and run the app
 
 ---
 
