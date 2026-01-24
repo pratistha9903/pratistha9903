@@ -15,8 +15,10 @@ who adapts fast in startup environments.
 - Developed Flutter dashboard with Riverpod state management
 - Deployed backend on Render
 
-🔗 Backend Repo:  
+🔗 Repo:  
+
 https://github.com/pratistha9903/smart-task-manager-fullstack
+
 ---
 
 ### 🔹 Industrial Downtime Tracker App
